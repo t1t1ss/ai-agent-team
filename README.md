@@ -13,7 +13,7 @@ When you run a business alone, you don't have a team to challenge your ideas. Th
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/ai-agent-team.git
+git clone https://github.com/t1t1ss/ai-agent-team.git
 cd ai-agent-team
 pip install -r requirements.txt
 export ANTHROPIC_API_KEY=your_key_here
